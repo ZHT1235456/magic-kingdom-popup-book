@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12091e">
+  <title>梦幻魔法王国 · 月光纸境</title>
+</head>
+<body>
+  <button class="desktop-exit" type="button" hidden aria-label="退出绘本" title="退出绘本">×</button>
+  <main class="reader" tabindex="0" aria-describedby="help">
+    <h1 class="visually-hidden">梦幻魔法王国</h1>
+    <img id="artwork" class="frame-art" src="./magic-kingdom-library.png" alt="" width="1434" height="1097" fetchpriority="high">
+    <figure id="stage" class="stage" aria-describedby="help" aria-label="梦幻魔法王国立体绘本"></figure>
+    <span class="side-rail side-rail-left" aria-hidden="true"></span>
+    <span class="side-rail side-rail-right" aria-hidden="true"></span>
+    <p id="help" class="visually-hidden">点两侧边框合书，点封皮开书。也可按空格开合，方向键切换章节，Home 键重置视角。</p>
+    <span id="chapter-status" class="visually-hidden" aria-live="polite"></span>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
