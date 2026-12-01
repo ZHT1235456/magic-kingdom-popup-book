@@ -18,11 +18,11 @@
 
 ## 截图
 
-以下为迭代过程中的实机画面。最终版以 Release 为准。
+以下截图取自 v1.0.0 Windows 便携版的实际运行画面。
 
 | 展开后的纸景 | 合上后的封面 |
 | --- | --- |
-| ![月瀑城堡展开画面](docs/screenshots/open-development.png) | ![合上后的硬壳封面](docs/screenshots/cover-development.png) |
+| ![月瀑城堡展开画面](docs/screenshots/open-release.jpg) | ![合上后的硬壳封面](docs/screenshots/cover-release.jpg) |
 
 ## 本地运行
 
